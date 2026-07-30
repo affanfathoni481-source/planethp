@@ -1,0 +1,43 @@
+.body {
+  background: black;
+}
+.saturnus {
+  height: 190px;
+  width: 270px;
+  display: block;
+  margin: auto;
+  border-radius: 20px;
+}
+.saturnuss {
+  font-size: larger;
+  font-style: bold;
+  color: #7a624d;
+}
+.apan {
+  color: white;
+  display: block;
+  text-align: center;
+  font-style: italic;
+  font-variant: underline;
+}
+.ig {
+  color: #0707d0;
+  font-size: large;
+  display: block;
+  text-align: center;
+}
+.merkurius {
+  height: 150px;
+  width: 300px;
+  display: block;
+  margin: auto;
+  border-radius: 20px;
+}
+.judul {
+  color: #7a624d
+}
+.uranus {
+  height: 200px;
+  display: block;
+  margin: auto;
+}
